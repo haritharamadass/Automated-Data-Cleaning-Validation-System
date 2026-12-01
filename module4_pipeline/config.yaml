@@ -1,0 +1,15 @@
+pipeline:
+  contamination: 0.02
+  knn_neighbors: 5
+  imputation_columns: []   # bosh = auto-detektohen kolonat me missing values
+
+paths:
+  profiling_report: "data/processed/profiling_report.json"
+  cleaned_data: "data/processed/cleaned_data.csv"
+  cleaning_log: "data/processed/cleaning_log.json"
+  validation_report: "data/processed/validation_report.json"
+  visuals_dir: "data/processed/visuals"
+  log_file: "data/processed/pipeline.log"
+
+validation:
+  target_column: "class"

@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-09-08T20:38:58.204443",
+  "quality_score_before": {
+    "score": 99.24,
+    "missing_pct": 0.0,
+    "duplicate_pct": 0.38,
+    "n_missing_cells": 0,
+    "n_duplicate_rows": 1081
+  },
+  "quality_score_after": {
+    "score": 100.0,
+    "missing_pct": 0.0,
+    "duplicate_pct": 0.0,
+    "n_missing_cells": 0,
+    "n_duplicate_rows": 0
+  },
+  "duplicates_removed": 1081,
+  "columns_imputed": [],
+  "imputation_method": "KNN (n_neighbors=5)"
+}

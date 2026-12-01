@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-09-08T21:49:59.148451",
+  "n_rows": 283726,
+  "rule_based_issues": {
+    "negative_amount_count": 0,
+    "negative_time_count": 0
+  },
+  "anomaly_detection": {
+    "isolation_forest": {
+      "method": "Isolation Forest",
+      "contamination": 0.02,
+      "precision": 0.0578,
+      "recall": 0.6934,
+      "f1_score": 0.1067,
+      "confusion_matrix": [
+        [
+          277906,
+          5347
+        ],
+        [
+          145,
+          328
+        ]
+      ],
+      "n_predicted_anomalies": 5675,
+      "n_actual_fraud": 473
+    },
+    "local_outlier_factor": {
+      "method": "Local Outlier Factor",
+      "contamination": 0.02,
+      "precision": 0.0245,
+      "recall": 0.2939,
+      "f1_score": 0.0452,
+      "confusion_matrix": [
+        [
+          277717,
+          5536
+        ],
+        [
+          334,
+          139
+        ]
+      ],
+      "n_predicted_anomalies": 5675,
+      "n_actual_fraud": 473
+    }
+  },
+  "overall_health_score": 37.47
+}
